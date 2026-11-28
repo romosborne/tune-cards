@@ -128,6 +128,7 @@
   tunes:
     - title: Castlevania
       key: Gm
+      chordsA: [Gm, F, Eb]
     - title: Waves of Rush
       key: Dm
   fav: true
